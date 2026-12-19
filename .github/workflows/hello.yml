@@ -1,0 +1,26 @@
+#Workflow
+
+name: YaRabbi
+
+#on tells when workflow should run 
+on:
+ workflow_dispatch:
+ 
+#Jobs
+#should be inside the workflow, ther can be one or more jobs.
+#jobs is an object so needs indention 
+jobs:
+#1st job
+   say-Yarabbi:
+   #creates an ephermal container with ubuntu running 
+   runs-on : ubuntu-latest
+   #ephermal container wil have steps to execute hence name those steps anduse run and run has command .
+
+
+Steps:
+    - name: I love you YaRabbbi
+    run: echo "YaaleemuYaallahu"
+#should ne inside the job
+
+#Actions
+#should be inside the steps
