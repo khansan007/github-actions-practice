@@ -1,25 +1,19 @@
-#Workflow
-
+# Workflow
 name: YaRabbi
 
-#on tells when workflow should run 
+# on tells when workflow should run
 on:
- workflow_dispatch:
- 
-#Jobs
-#should be inside the workflow, ther can be one or more jobs.
-#jobs is an object so needs indention 
-jobs:
-#1st job
-   say-Yarabbi:
-   #creates an ephermal container with ubuntu running 
-#ephermal container wil have steps to execute hence name those steps anduse run and run has command .
-   runs-on: ubuntu-latest
-   steps:
-    - name: I love you YaRabbb
-    run: echo "YaaleemuYaallahu"
-    
-#should ne inside the job
+  workflow_dispatch:
 
-#Actions
-#should be inside the steps
+# Jobs
+# should be inside the workflow, there can be one or more jobs.
+# jobs is an object so needs indentation
+jobs:
+  # 1st job
+  say-Yarabbi:
+    # creates an ephemeral container with ubuntu running
+    # ephemeral container will have steps to execute hence name those steps and use run
+    runs-on: ubuntu-latest
+    steps:
+      - name: I love you YaRabbb
+        run: echo "YaaleemuYaallahu"
