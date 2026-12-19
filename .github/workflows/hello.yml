@@ -13,11 +13,12 @@ jobs:
 #1st job
    say-Yarabbi:
    #creates an ephermal container with ubuntu running 
-   runs-on : ubuntu-latest
-   #ephermal container wil have steps to execute hence name those steps anduse run and run has command .
-steps:
-    - name: I love you YaRabbbi
+#ephermal container wil have steps to execute hence name those steps anduse run and run has command .
+   runs-on: ubuntu-latest
+   steps:
+    - name: I love you YaRabbb
     run: echo "YaaleemuYaallahu"
+    
 #should ne inside the job
 
 #Actions
