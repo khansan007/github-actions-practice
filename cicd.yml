@@ -24,5 +24,5 @@ on:
     runs-on: ubuntu-latest
     steps:
      - name: Deploying on the machine 
-       run: echo "Deploying on the code"
+       run:  echo "Deploying on the code"
   
