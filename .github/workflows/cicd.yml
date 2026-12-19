@@ -8,17 +8,17 @@ on:
       runs-on: ubuntu-latest
       steps:
     - name: Clone the code 
-      run:echo "Cloning the code"
+      run: echo "Cloning the code"
     build:
       runs-on: ubuntu-latest
       steps:
     - name: Build using Docker 
-      run:echo "Build using Docker"
+      run: echo "Build using Docker"
     test:
       runs-on: ubuntu-latest
       steps:
      - name: Running test cases 
-       run:echo "Testing the app"
+       run: echo "Testing the app"
    
     deploy:
       runs-on: ubuntu-latest
