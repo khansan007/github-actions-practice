@@ -15,8 +15,6 @@ jobs:
    #creates an ephermal container with ubuntu running 
    runs-on : ubuntu-latest
    #ephermal container wil have steps to execute hence name those steps anduse run and run has command .
-
-
 Steps:
     - name: I love you YaRabbbi
     run: echo "YaaleemuYaallahu"
